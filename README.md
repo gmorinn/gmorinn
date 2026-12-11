@@ -1,26 +1,33 @@
-<h1 align="center">Hi 👋, I'm Guillaume</h1>
-<h3 align="center">I am a French developer passionate about app development</h3>
+# Hi, I'm Guillaume 👋
 
-- 🌱 I’m currently learning **data structures, Golang and deepening my skills in React**
+**Senior Backend Engineer** · Go · TypeScript (Node.js) · PostgreSQL
 
-- 👨‍💻 All of my projects are available at [https://github.com/gmorinn](https://github.com/gmorinn)
+I build APIs, data models and search for products in production. What I enjoy most is finding out why a system hits its limits, fixing it, and measuring the result.
 
-- 📫 How to reach me **guillaume.morin@epitech.eu**
+- 🏃 Currently: backend at **Racemappr**, a ticketing and social platform for sports events
+- 📍 Remote from France · French, English, Spanish
+- 💼 Open to Senior Backend roles (Go, Node.js)
 
-- 📄 Know about my experiences [guillaume-morin.fr](https://guillaume-morin.fr/)
+## Recent work
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/guillaume-morin-web" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+- **SQL performance**: a production query went from **1.9 s to 10 ms** (190×, 50k orders) after replacing per-row RLS with a single access check and index-based lookups. No more timeouts.
+- **Search**: migrated a PostgreSQL → Typesense sync (**146k+ events**, 7 collections) from pg_cron triggers to **Change Data Capture** over logical replication, with a zero-downtime cutover and instant rollback.
+- **LLM pipeline**: multi-agent pipeline that finds, qualifies and extracts events from the web. Model migration validated by replay: recall **67% → 89%**, cost per event **cut 7×**.
+- **GraphQL APIs in Go**: schema-driven (gqlgen + sqlc), up to ~120 operations per API, with JWT auth, role directives, query complexity limits and DataLoader against N+1.
+
+## How I work
+
+I write technical decisions down (ADRs, specs) before coding, and I check every change against a measured baseline.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ts,nodejs,postgres,graphql,supabase,nextjs,react,docker,githubactions,linux" alt="Go, TypeScript, Node.js, PostgreSQL, GraphQL, Supabase, Next.js, React, Docker, GitHub Actions, Linux" />
 </p>
 
-<h3 align="left">My community:</h3>
-<p align="left">
-<a href="https://www.instagram.com/gm_entrepreneur" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
+Also: Typesense · Change Data Capture · PostGIS · Stripe Connect · Vercel AI SDK · pgTAP · React Native
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>  <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>  </p>
+## Get in touch
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gmorinn&hide=css)](https://github.com/anuraghazra/github-readme-stats)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=gmorinn&show_icons=true&theme=tokyonight)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/guillaume-morin-web)
+[![Email](https://img.shields.io/badge/Email-guillaume.morin974%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:guillaume.morin974@gmail.com)
